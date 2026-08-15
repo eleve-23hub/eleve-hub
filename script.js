@@ -116,8 +116,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 email:
                     formData.get("email"),
 
-                dob:
-                    formData.get("dob"),
+                dateOfBirth:
+    formData.get("dob"),
+                    
 
                 gender:
                     formData.get("gender"),
